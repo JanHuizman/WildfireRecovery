@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 
 # ── 1. INITIALISE GEE ────────────────────────────────────────────────────────
-ee.Initialize(project='thesis-471115')
+ee.Initialize(project='yourprojectid')
 
 
 # ── 2. FIRE LIST — add or remove fires here ──────────────────────────────────
